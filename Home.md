@@ -1,1 +1,5 @@
-Welcome to the back-to-bed wiki!
+> Welcome to the official wiki for **Back To Bed**, the Minecraft mod that lets you teleport back to your bed using magical tools called **Returners**.
+
+## 🕒 Versions
+- [v1.2.0 (Current)](v1.2.0.md)
+- v1.3 (Planned)
